@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "username": "yoochris",
+      "displayName": "chris",
+      "password": "4050f6eed8068de1d0ae18c901a4220a:e83cd36748a282a347880b29c8cc3096c2f61b0d4edd9d2a605beee3130a6c82befeeccc93146e27b64eda89d0132c58ec233265eaecc6bd135f7893e3008cf6",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=yoochris",
+      "createdAt": 1783973564324
+    },
+    {
+      "username": "canter",
+      "displayName": "can",
+      "password": "2efe8e9a4e9d3d57499e4d81c4ca24ce:516d2d2956a85c93e1046fc865c89c8a5c99064525141c82f1b6b20eecd364df70541ec52dc66f626eb7d4d81642b641e85cb9632cb922ff129a5204cfc56b1c",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=canter",
+      "createdAt": 1783974059869
+    }
+  ],
+  "messages": [
+    {
+      "id": "50e718e0-8125-4eda-a30c-8a35c98c1f74",
+      "chatId": "canter__yoochris",
+      "from": "yoochris",
+      "to": "canter",
+      "groupId": null,
+      "type": "text",
+      "content": "hello",
+      "meta": {},
+      "timestamp": 1783974094160
+    },
+    {
+      "id": "a8085c12-a895-4002-afe6-edce9fefec4c",
+      "chatId": "canter__yoochris",
+      "from": "canter",
+      "to": "yoochris",
+      "groupId": null,
+      "type": "text",
+      "content": "hello",
+      "meta": {},
+      "timestamp": 1783974106969
+    }
+  ],
+  "groups": []
+}
